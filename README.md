@@ -21,13 +21,6 @@ A Hogwarts Legacy RP Server — static website
 | hero.png | Castle background |
 | moonveil-crest.png | Logo/icon |
 
-## Discord and launcher
-
-- Set `discordInvite` in `config.js` to your real Discord invite URL.
-- The Discord Login button requires a secure backend that handles Discord OAuth and establishes a session. GitHub Pages only serves static files, so the login will remain unconnected until you deploy and configure such a backend. Set `discordLogin` to the actual backend's OAuth start URL after setup.
-- Do not put Discord client secrets, API keys, bot tokens, or private user records into any website file.
-- The homepage describes downloading the launcher and completing the whitelist. It does not yet distribute the launcher or process whitelist applications.
-
 ## Role availability
 
 Edit `roles-data.js` directly, or visit `roles-editor.html` on your hosted website. The visual editor lets you change role names, groups, descriptions, and individual statuses and add new roles. Status values are `open`, `closed`, and `pending` (not confirmed).
