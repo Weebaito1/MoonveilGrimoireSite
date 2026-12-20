@@ -1,18 +1,5 @@
 # Moonveil Grimoire
 A Hogwarts Legacy RP Server — static website
-
-This package contains the complete current website, ready for GitHub Pages, including all HTML pages, styling, scripts, original crest, background artwork, searchable rules, role directory and editor, and the five-step joining process. No build or package installation is needed.
-
-## Publish with GitHub Pages
-
-1. Create a new GitHub repository (for example, `moonveil-grimoire`). For free GitHub Pages hosting, use a public repository. Review the content first; Pages is publicly visible.
-2. Extract the ZIP, then upload the **contents** directly into the repository. The `index.html` file must be at the root, not nested in another folder.
-3. Commit your upload to the `main` branch.
-4. In the repository, select Settings → Pages. Under Build and deployment, select Deploy from a branch. Select `main` and `/(root)`, then Save.
-5. GitHub will show the website URL after deployment. You can also preview the website locally by opening `index.html` in a browser.
-
-Reference: https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
-
 ## Editing
 
 | File | Purpose |
