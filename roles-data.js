@@ -11,23 +11,25 @@ window.MOONVEIL_ROLES = [
   ]},
   { "name": "Faculty", "description": "Teach and mentor the next generation of witches and wizards.", "groups": [
     { "name": "Professors", "roles": [
+      { "name": "Alchemy Professor", "status": "open" },
+      { "name": "Ancient Runes Professor", "status": "open" },
+      { "name": "Arithmancy Professor", "status": "open" },
       { "name": "Astronomy Professor", "status": "closed" },
+      { "name": "Care of Magical Creatures Professor", "status": "open" },
+      { "name": "Charms Professor", "status": "open" },
       { "name": "Defense Against the Dark Arts Professor", "status": "closed" },
+      { "name": "Divination Professor", "status": "Open" },
+      { "name": "Flying Instructor", "status": "open" },
       { "name": "Herbology Professor", "status": "closed" },
+      { "name": "History of Magic Professor", "status": "open" },
+      { "name": "Magical Theory Professor", "status": "open" }
+      { "name": "Muggle Studies Professor", "status": "open" }
       { "name": "Potions Professor", "status": "closed" },
-      { "name": "Charms Professor", "status": "pending" },
-      { "name": "Transfiguration Professor", "status": "pending" },
-      { "name": "History of Magic Professor", "status": "pending" },
-      { "name": "Divination Professor", "status": "pending" },
-      { "name": "Care of Magical Creatures Professor", "status": "pending" },
-      { "name": "Flying Instructor", "status": "pending" },
-      { "name": "Ancient Runes Professor", "status": "pending" },
-      { "name": "Arithmancy Professor", "status": "pending" },
-      { "name": "Muggle Studies Professor", "status": "pending" }
+      { "name": "Transfiguration Professor", "status": "open" },
     ]},
     { "name": "School Staff", "roles": [
-      { "name": "Headmaster / Headmistress", "status": "pending" },
-      { "name": "Deputy Head", "status": "pending" },
+      { "name": "Headmaster / Headmistress", "status": "closed" },
+      { "name": "Deputy Head", "status": "closed" },
       { "name": "Librarian", "status": "pending" },
       { "name": "Groundskeeper", "status": "pending" },
       { "name": "Caretaker", "status": "pending" }
@@ -59,8 +61,8 @@ window.MOONVEIL_ROLES = [
     { "name": "Law Enforcement", "roles": [
       { "name": "Head Auror", "status": "pending" },
       { "name": "Auror", "status": "pending" },
-      { "name": "Auror Trainee", "status": "pending" },
-      { "name": "Magical Law Enforcement Officer", "status": "pending" }
+      { "name": "Auror Trainee", "status": "open" },
+      { "name": "Magical Law Enforcement Officer", "status": "open" }
     ]}
   ]},
   { "name": "Merchants & Professionals", "description": "Build a livelihood and provide services to the wizarding world.", "groups": [
