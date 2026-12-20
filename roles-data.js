@@ -5,14 +5,40 @@
 // Student houses, unconfirmed roles and law enforcement (unknown capacities) remain manual.
 // Confirmed faculty, village healer and merchant roles assume one slot each; Hogwarts has four healer slots.
 window.MOONVEIL_ROLES = [
-  { "name": "Students", "description": "Choose a house and begin your magical education.", "groups": [
-    { "name": "Hogwarts Houses", "roles": [
-      {"name": "Gryffindor", "status": "open", "totalSlots": 100, "filledSlots": 0}},
-      {"name": "Hufflepuff", "status": "open", "totalSlots": 100, "filledSlots": 0}},
-      {"name": "Ravenclaw", "status": "open", "totalSlots": 100, "filledSlots": 0}},
-      {"name": "Slytherin", "status": "open", "totalSlots": 100, "filledSlots": 0}}
-    ]}
-  ]},
+  {
+  "name": "Students", "description": "Choose a house and begin your magical education.",
+    "groups": [
+    {
+      "name": "Hogwarts Houses",
+      "roles": [
+        {
+          "name": "Gryffindor",
+          "status": "open",
+          "totalSlots": 100,
+          "filledSlots": 0
+        },
+        {
+          "name": "Hufflepuff",
+          "status": "open",
+          "totalSlots": 100,
+          "filledSlots": 0
+        },
+        {
+          "name": "Ravenclaw",
+          "status": "open",
+          "totalSlots": 100,
+          "filledSlots": 0
+        },
+        {
+          "name": "Slytherin",
+          "status": "open",
+          "totalSlots": 100,
+          "filledSlots": 0
+        }
+      ]
+    }
+  ]
+},
   { "name": "Faculty", "description": "Teach and mentor the next generation of witches and wizards.", "groups": [
     { "name": "Professors", "roles": [
       {"name": "Alchemy Professor", "status": "open", "totalSlots": 1, "filledSlots": 0},
