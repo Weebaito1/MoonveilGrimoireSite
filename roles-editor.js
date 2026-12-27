@@ -53,7 +53,7 @@
         refreshStatus(r);total.value=String(r.totalSlots);filled.max=String(r.totalSlots);
         filled.value=String(r.filledSlots);
         result.textContent=(r.totalSlots-r.filledSlots)+' of '+r.totalSlots+' available · '+(r.status==='open'?'Open':'Closed / Taken');
-        result.style.color=r.status==='open'?'#94D9AD':'#F1A3A1';
+        result.style.color=r.status==='open'?'var(--open)':'var(--closed)';
       }
       total.addEventListener('change',()=>{
         const value=Number(total.value);

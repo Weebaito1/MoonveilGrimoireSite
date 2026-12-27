@@ -218,3 +218,31 @@
   }
   ready();
 })();
+
+// Mobile navigation disclosure
+(() => {
+  const bar = document.querySelector('.navbar');
+  const toggle = bar?.querySelector('.menu-toggle');
+  const links = bar?.querySelector('#site-links');
+  if (!toggle || !links) return;
+  const mobile = window.matchMedia('(max-width:850px)');
+  const expanded = () => toggle.getAttribute('aria-expanded') === 'true';
+  const close = () => toggle.setAttribute('aria-expanded', 'false');
+  toggle.addEventListener('click', () => toggle.setAttribute('aria-expanded', String(!expanded())));
+  document.addEventListener('click', event => {
+    if (expanded() && !toggle.contains(event.target) &&
+        (!links.contains(event.target) || event.target.closest('a, button'))) close();
+  });
+  document.addEventListener('focusin', event => {
+    if (!links.contains(event.target) && !toggle.contains(event.target)) close();
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && expanded()) {
+      close();
+      toggle.focus();
+    }
+  });
+  mobile.addEventListener('change', close);
+  window.addEventListener('pageshow', close);
+  bar.classList.add('enhanced');
+})();
