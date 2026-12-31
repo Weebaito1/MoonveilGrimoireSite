@@ -51,8 +51,8 @@ window.MOONVEIL_ROLES = [
       {"name": "Divination Professor", "status": "open", "totalSlots": 1, "filledSlots": 0},
       {"name": "Flying Instructor", "status": "open", "totalSlots": 1, "filledSlots": 0},
       {"name": "Herbology Professor", "status": "open", "totalSlots": 1, "filledSlots": 0},
-      {"name": "History of Magic Professor", "status": "open", "totalSlots": 1, "filledSlots": 0},
-      {"name": "Magical Theory Professor", "status": "open", "totalSlots": 1, "filledSlots": 0},
+      {"name": "History of Magic Professor", "status": "pending", "totalSlots": 1, "filledSlots": 0},
+      {"name": "Magical Theory Professor", "status": "pending", "totalSlots": 1, "filledSlots": 0},
       {"name": "Muggle Studies Professor", "status": "open", "totalSlots": 1, "filledSlots": 0},
       {"name": "Potions Professor", "status": "closed", "totalSlots": 1, "filledSlots": 1},
       {"name": "Transfiguration Professor", "status": "closed", "totalSlots": 1, "filledSlots": 1}
