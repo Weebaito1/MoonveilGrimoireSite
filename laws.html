@@ -131,7 +131,7 @@
         .law-tools input { font-size:.92rem }
         .law-status { font-size:.81rem }
       }
-      @media (prefers-reduced-motion:reduce) { html:has(#law-book) { scroll-behavior:auto } }
+      @media (prefers-reduced-motion:reduce) { l:has(#law-book) { scroll-behavior:auto } }
       @media print {
         body:has(#law-book) :is(.header,.footer,.law-contents,.law-find,.law-top,.law-toggle) { display:none }
         .law-page { display:block; padding:0 }
@@ -143,20 +143,20 @@
     </style>
   </head>
   <body><header class="header">
-    <div class="wrap navbar"><a class="brand" href="index.html" aria-label="Moonveil Grimoire Home">
+    <div class="wrap navbar"><a class="brand" href="/" aria-label="Moonveil Grimoire Home">
       <img class="crest" src="moonveil-crest.png" alt="" width="58" height="58">
       <div class="wordmark">Moonveil Grimoire<small>A Hogwarts Legacy RP Server</small></div>
     </a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-links"><span aria-hidden="true"></span>Menu</button>
     <div id="site-links"><div class="actions"><a class="btn compact" href="https://github.com/Weebaito1/MoonveilGrimoireSite/releases/latest/download/Moonveil-Grimoire-Setup.exe">Download Launcher</a>
       <button class="btn primary compact" data-discord="join">Join Discord</button></div>
       <nav class="navlinks" id="navigation" aria-label="Main navigation">
-        <a href="index.html">Home</a>
-        <a href="lore.html">Lore</a>
-        <a href="rules.html">Rules</a>
-        <a href="laws.html" aria-current="page">Laws of the Land</a>
-        <a href="school.html">The School</a>
-        <a href="faq.html">FAQ</a>
-        <a href="roles.html">Roles</a></nav></div></div></header>
+        <a href="/">Home</a>
+        <a href="lore">Lore</a>
+        <a href="rules">Rules</a>
+        <a href="laws" aria-current="page">Laws of the Land</a>
+        <a href="school">The School</a>
+        <a href="faq">FAQ</a>
+        <a href="roles">Roles</a></nav></div></div></header>
     <main id="law-book">
       <section class="law-banner" aria-labelledby="law-heading">
         <div class="wrap">
@@ -181,7 +181,7 @@
             <a href="#chapter-10"><span>X</span>Penalties</a>
           </nav>
           <div class="law-note">
-            <a href="rules.html#chapter-10">Community rules for players</a>
+            <a href="rules#chapter-10">Community rules for players</a>
             <p>These laws apply in character. Extended custody requires staff approval and the affected player’s explicit agreement. Major consequences and permanent loss of important possessions require staff review.</p>
           </div>
         </aside>
@@ -484,11 +484,11 @@
         </div>
       </div>
     </main>
-    <footer class="footer"><div class="wrap"><a class="brand" href="index.html">
+    <footer class="footer"><div class="wrap"><a class="brand" href="/">
       <img class="crest" src="moonveil-crest.png" alt="" width="58" height="58">
       <div class="wordmark">Moonveil Grimoire<small>A Hogwarts Legacy RP Server</small></div></a>
       <p>A fan-made, story-driven wizarding roleplay community.</p><div class="footer-nav">
-        <a href="rules.html">Rules</a><a href="faq.html">FAQ</a></div></div></footer>
+        <a href="rules">Rules</a><a href="faq">FAQ</a></div></div></footer>
     <dialog class="dialog" aria-labelledby="dialog-heading"><button class="close" data-close aria-label="Close">×</button>
       <h2 id="dialog-heading">Discord</h2><p></p><button data-close class="btn">Close</button></dialog>
     <script>
