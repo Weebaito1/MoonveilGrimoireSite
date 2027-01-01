@@ -51,8 +51,8 @@ window.MOONVEIL_ROLES = [
       {"name": "Divination Professor", "status": "open", "totalSlots": 1, "filledSlots": 0},
       {"name": "Flying Instructor", "status": "open", "totalSlots": 1, "filledSlots": 0},
       {"name": "Herbology Professor", "status": "open", "totalSlots": 1, "filledSlots": 0},
-      {"name": "History of Magic Professor", "status": "closed", "totalSlots": 1, "filledSlots": 0},
-      {"name": "Magical Theory Professor", "status": "closed", "totalSlots": 1, "filledSlots": 0},
+      {"name": "History of Magic Professor", "status": "closed", "totalSlots": 1, "filledSlots": 1},
+      {"name": "Magical Theory Professor", "status": "closed", "totalSlots": 1, "filledSlots": 1},
       {"name": "Muggle Studies Professor", "status": "open", "totalSlots": 1, "filledSlots": 0},
       {"name": "Potions Professor", "status": "closed", "totalSlots": 1, "filledSlots": 1},
       {"name": "Transfiguration Professor", "status": "closed", "totalSlots": 1, "filledSlots": 1}
@@ -60,7 +60,7 @@ window.MOONVEIL_ROLES = [
     { "name": "School Staff", "roles": [
       {"name": "Headmaster / Headmistress", "status": "closed", "totalSlots": 1, "filledSlots": 1},
       {"name": "Deputy Head", "status": "closed", "totalSlots": 1, "filledSlots": 1},
-      {"name": "Librarian", "status": "closed"},
+      {"name": "Librarian", "status": "closed", "totalSlots": 1, "filledSlots": 1},
       {"name": "Groundskeeper", "status": "pending"},
       {"name": "Caretaker", "status": "pending"}
     ]}
